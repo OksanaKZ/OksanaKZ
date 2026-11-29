@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Вайб-кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки](https://habr.com/ru/articles/1113818/?utm_campaign=1113818&utm_source=habrahabr&utm_medium=rss)
+- [Слоп я создающий или креатив имею?](https://habr.com/ru/articles/1112324/?utm_campaign=1112324&utm_source=habrahabr&utm_medium=rss)
 - [Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest](https://habr.com/ru/articles/1113752/?utm_campaign=1113752&utm_source=habrahabr&utm_medium=rss)
 - [Я добавил в рацию 68 новых реплик, а бот-тестировщик поймал в них водителя, который болеет за чужую команду](https://habr.com/ru/articles/1113632/?utm_campaign=1113632&utm_source=habrahabr&utm_medium=rss)
 - [Часть 1. Selenium, Playwright и двадцать лет ожидания одной кнопки](https://habr.com/ru/articles/1112876/?utm_campaign=1112876&utm_source=habrahabr&utm_medium=rss)
-- [От требования регулятора до OVAL‑проверки: как формализовать нормативный текст](https://habr.com/ru/companies/kaspersky/articles/1113108/?utm_campaign=1113108&utm_source=habrahabr&utm_medium=rss)
-- [24 открытых Django‑проекта против моего статического парсера: код, которого нет в туториалах](https://habr.com/ru/articles/1113182/?utm_campaign=1113182&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

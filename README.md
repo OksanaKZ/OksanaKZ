@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Как мы научились тестировать RAG: от API-автотестов до Eval-Driven Development](https://habr.com/ru/companies/alfa/articles/1112762/?utm_campaign=1112762&utm_source=habrahabr&utm_medium=rss)
+- [Anthropic объявила о найденном с помощью Claude методе атаки на ML-KEM и ML-DSA](https://habr.com/ru/articles/1114326/?utm_campaign=1114326&utm_source=habrahabr&utm_medium=rss)
+- [Кто нажал «Сохранить»? Анатомия клика в Selenium и Playwright](https://habr.com/ru/articles/1113608/?utm_campaign=1113608&utm_source=habrahabr&utm_medium=rss)
 - [Настраиваем visual regression через Storybook и Playwright](https://habr.com/ru/companies/cloud_ru/articles/1113978/?utm_campaign=1113978&utm_source=habrahabr&utm_medium=rss)
 - [Генерация автотестов из ручных: подробный разбор скилла для Playwright](https://habr.com/ru/companies/testops_tms/articles/1113280/?utm_campaign=1113280&utm_source=habrahabr&utm_medium=rss)
-- [Мы 8 лет считали автотесты железа роскошью. Но пришёл ИИ](https://habr.com/ru/articles/1113436/?utm_campaign=1113436&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] VC-1K: что получится, если перепроверить датасет для видеозвонков](https://habr.com/ru/articles/1113872/?utm_campaign=1113872&utm_source=habrahabr&utm_medium=rss)
-- [Вайб‑кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки](https://habr.com/ru/articles/1113818/?utm_campaign=1113818&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

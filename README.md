@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Как мы научились тестировать RAG: от API-автотестов до Eval-Driven Development](https://habr.com/ru/companies/alfa/articles/1112762/?utm_campaign=1112762&utm_source=habrahabr&utm_medium=rss)
-- [Anthropic объявила о найденном с помощью Claude методе атаки на ML-KEM и ML-DSA](https://habr.com/ru/articles/1114326/?utm_campaign=1114326&utm_source=habrahabr&utm_medium=rss)
-- [Кто нажал «Сохранить»? Анатомия клика в Selenium и Playwright](https://habr.com/ru/articles/1113608/?utm_campaign=1113608&utm_source=habrahabr&utm_medium=rss)
-- [Настраиваем visual regression через Storybook и Playwright](https://habr.com/ru/companies/cloud_ru/articles/1113978/?utm_campaign=1113978&utm_source=habrahabr&utm_medium=rss)
-- [Генерация автотестов из ручных: подробный разбор скилла для Playwright](https://habr.com/ru/companies/testops_tms/articles/1113280/?utm_campaign=1113280&utm_source=habrahabr&utm_medium=rss)
+- [Хакер взломал Hex.pm, воспользовавшись уязвимостью для захвата контроля над шестью серверами бэкенда платформы](https://habr.com/ru/articles/1114468/?utm_campaign=1114468&utm_source=habrahabr&utm_medium=rss)
+- [POS Analyzer — как я автоматизировал проверку логов платёжных терминалов](https://habr.com/ru/articles/1114760/?utm_campaign=1114760&utm_source=habrahabr&utm_medium=rss)
+- [Тесты зелёные, а поиск не работает: 27 дефектов в восьми проектах, написанных ИИ](https://habr.com/ru/articles/1114734/?utm_campaign=1114734&utm_source=habrahabr&utm_medium=rss)
+- [Агенты ускорили код. Где теперь застревает delivery](https://habr.com/ru/articles/1114546/?utm_campaign=1114546&utm_source=habrahabr&utm_medium=rss)
+- [Vanessa Automation и Консоль запросов. Как получить информативные ошибки в отчете при поломке сценариев?](https://habr.com/ru/articles/1114656/?utm_campaign=1114656&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

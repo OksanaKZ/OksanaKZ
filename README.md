@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Хакер взломал Hex.pm, воспользовавшись уязвимостью для захвата контроля над шестью серверами бэкенда платформы](https://habr.com/ru/articles/1114468/?utm_campaign=1114468&utm_source=habrahabr&utm_medium=rss)
-- [POS Analyzer — как я автоматизировал проверку логов платёжных терминалов](https://habr.com/ru/articles/1114760/?utm_campaign=1114760&utm_source=habrahabr&utm_medium=rss)
-- [Тесты зелёные, а поиск не работает: 27 дефектов в восьми проектах, написанных ИИ](https://habr.com/ru/articles/1114734/?utm_campaign=1114734&utm_source=habrahabr&utm_medium=rss)
-- [Агенты ускорили код. Где теперь застревает delivery](https://habr.com/ru/articles/1114546/?utm_campaign=1114546&utm_source=habrahabr&utm_medium=rss)
-- [Vanessa Automation и Консоль запросов. Как получить информативные ошибки в отчете при поломке сценариев?](https://habr.com/ru/articles/1114656/?utm_campaign=1114656&utm_source=habrahabr&utm_medium=rss)
+- [Мини-задача: проверяем фильтр заявок](https://habr.com/ru/companies/naumen/articles/1115168/?utm_campaign=1115168&utm_source=habrahabr&utm_medium=rss)
+- [AI Council: доставлять знания ИИ-агенту стало вдвое дешевле, а код не стал хуже](https://habr.com/ru/articles/1115102/?utm_campaign=1115102&utm_source=habrahabr&utm_medium=rss)
+- [DoS‑атака на ревью. Что делать, когда нейросеть пишет код быстрее, чем команда успевает его читать](https://habr.com/ru/companies/kaspersky/articles/1114916/?utm_campaign=1114916&utm_source=habrahabr&utm_medium=rss)
+- [ИИ-агент ослабляет 20% старых тестов: что даёт храповик в дополнение к гейту PDLC](https://habr.com/ru/articles/1114748/?utm_campaign=1114748&utm_source=habrahabr&utm_medium=rss)
+- [white-box или black-box: сколько стоит нагрузочное тестирование в токенах](https://habr.com/ru/articles/1114758/?utm_campaign=1114758&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

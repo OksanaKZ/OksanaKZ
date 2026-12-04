@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Мини-задача: проверяем фильтр заявок](https://habr.com/ru/companies/naumen/articles/1115168/?utm_campaign=1115168&utm_source=habrahabr&utm_medium=rss)
-- [AI Council: доставлять знания ИИ-агенту стало вдвое дешевле, а код не стал хуже](https://habr.com/ru/articles/1115102/?utm_campaign=1115102&utm_source=habrahabr&utm_medium=rss)
-- [DoS‑атака на ревью. Что делать, когда нейросеть пишет код быстрее, чем команда успевает его читать](https://habr.com/ru/companies/kaspersky/articles/1114916/?utm_campaign=1114916&utm_source=habrahabr&utm_medium=rss)
-- [ИИ-агент ослабляет 20% старых тестов: что даёт храповик в дополнение к гейту PDLC](https://habr.com/ru/articles/1114748/?utm_campaign=1114748&utm_source=habrahabr&utm_medium=rss)
-- [white-box или black-box: сколько стоит нагрузочное тестирование в токенах](https://habr.com/ru/articles/1114758/?utm_campaign=1114758&utm_source=habrahabr&utm_medium=rss)
+- [Восьмиклассник взломал три образовательные инфоплатформы Казахстана](https://habr.com/ru/articles/1115752/?utm_campaign=1115752&utm_source=habrahabr&utm_medium=rss)
+- [Вход в ReportPortal через свой GitLab — теперь с открытым плагином](https://habr.com/ru/articles/1115748/?utm_campaign=1115748&utm_source=habrahabr&utm_medium=rss)
+- [Автотест упал. Что дальше? Как TMS помогает разобраться с падениями и оценить риски релиза](https://habr.com/ru/articles/1115716/?utm_campaign=1115716&utm_source=habrahabr&utm_medium=rss)
+- [ИИ проверяет чтение вслух. А кто проверит ИИ?](https://habr.com/ru/articles/1115644/?utm_campaign=1115644&utm_source=habrahabr&utm_medium=rss)
+- [Бот отвечает по базе знаний, а суммы и ссылки за ним проверяет код](https://habr.com/ru/articles/1115596/?utm_campaign=1115596&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Как выпускать доработки 1С и точно знать, какая сборка стоит у клиента](https://habr.com/ru/companies/infostart/articles/1115928/?utm_campaign=1115928&utm_source=habrahabr&utm_medium=rss)
+- [Как команда AI-агентов решает 200 задач в месяц всего за $200, или как я создал AI-Factory](https://habr.com/ru/companies/relog_tms/articles/1115824/?utm_campaign=1115824&utm_source=habrahabr&utm_medium=rss)
 - [Восьмиклассник взломал три образовательные инфоплатформы Казахстана](https://habr.com/ru/articles/1115752/?utm_campaign=1115752&utm_source=habrahabr&utm_medium=rss)
 - [Вход в ReportPortal через свой GitLab — теперь с открытым плагином](https://habr.com/ru/articles/1115748/?utm_campaign=1115748&utm_source=habrahabr&utm_medium=rss)
 - [Автотест упал. Что дальше? Как TMS помогает разобраться с падениями и оценить риски релиза](https://habr.com/ru/articles/1115716/?utm_campaign=1115716&utm_source=habrahabr&utm_medium=rss)
-- [ИИ проверяет чтение вслух. А кто проверит ИИ?](https://habr.com/ru/articles/1115644/?utm_campaign=1115644&utm_source=habrahabr&utm_medium=rss)
-- [Бот отвечает по базе знаний, а суммы и ссылки за ним проверяет код](https://habr.com/ru/articles/1115596/?utm_campaign=1115596&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

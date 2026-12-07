@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Как мы подключали Claude Code и Codex к своей платформе и проверяли, нужны ли им скиллы](https://habr.com/ru/companies/just_ai/articles/1116896/?utm_campaign=1116896&utm_source=habrahabr&utm_medium=rss)
+- [Воспроизведение голосового сообщения в Telegram может привести к захвату контроля над устройством с мессенджером](https://habr.com/ru/articles/1116898/?utm_campaign=1116898&utm_source=habrahabr&utm_medium=rss)
 - [Проект InputLab помогает провести полный анализ всех устройств ввода в Windows 10/11](https://habr.com/ru/articles/1116456/?utm_campaign=1116456&utm_source=habrahabr&utm_medium=rss)
 - [О самостоятельности программирующих агентов. Часть 4: Исследование и выводы](https://habr.com/ru/articles/1116562/?utm_campaign=1116562&utm_source=habrahabr&utm_medium=rss)
 - [О самостоятельности программирующих агентов. Часть 2: Проверка изменений](https://habr.com/ru/articles/1116556/?utm_campaign=1116556&utm_source=habrahabr&utm_medium=rss)
-- [О самостоятельности программирующих агентов. Часть 1: Права агента и обратная связь](https://habr.com/ru/articles/1116550/?utm_campaign=1116550&utm_source=habrahabr&utm_medium=rss)
-- [Как выпускать доработки 1С и точно знать, какая сборка стоит у клиента](https://habr.com/ru/companies/infostart/articles/1115928/?utm_campaign=1115928&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Как я писал сетевой chaos-прокси под Windows для одного .exe &lpar;и сколько раз сломал себе интернет&rpar;](https://habr.com/ru/articles/1117676/?utm_campaign=1117676&utm_source=habrahabr&utm_medium=rss)
+- [От строки лога к объяснению: развитие POS Analyzer для разбора платёжных операций](https://habr.com/ru/articles/1117668/?utm_campaign=1117668&utm_source=habrahabr&utm_medium=rss)
 - [Охота на Уютного медведя или кого в действительности видит ваш SOC](https://habr.com/ru/companies/otus/articles/1112844/?utm_campaign=1112844&utm_source=habrahabr&utm_medium=rss)
 - [Как ИИ помог нам контролировать качество журналов и не утонуть в данных](https://habr.com/ru/companies/sberbank/articles/1116926/?utm_campaign=1116926&utm_source=habrahabr&utm_medium=rss)
-- [ИИ-агент на веб-CTF: четыре типа задач и разбор его решений](https://habr.com/ru/companies/cloud4y/articles/1117280/?utm_campaign=1117280&utm_source=habrahabr&utm_medium=rss)
-- [Как мы подключали Claude Code и Codex к своей платформе и проверяли, нужны ли им скиллы](https://habr.com/ru/companies/just_ai/articles/1116896/?utm_campaign=1116896&utm_source=habrahabr&utm_medium=rss)
-- [Воспроизведение голосового сообщения в Telegram может привести к захвату контроля над устройством с мессенджером](https://habr.com/ru/articles/1116898/?utm_campaign=1116898&utm_source=habrahabr&utm_medium=rss)
+- [ИИ‑агент на веб‑CTF: четыре типа задач и разбор его решений](https://habr.com/ru/companies/cloud4y/articles/1117280/?utm_campaign=1117280&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

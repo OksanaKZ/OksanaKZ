@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире](https://habr.com/ru/articles/1117984/?utm_campaign=1117984&utm_source=habrahabr&utm_medium=rss)
+- [Сериал «Медведь» глазами тестировщика: как совмещать скорость и качество в разработке](https://habr.com/ru/companies/skbkontur/articles/1113876/?utm_campaign=1113876&utm_source=habrahabr&utm_medium=rss)
+- [Рецензия на книгу «Тестирование с помощью искусственного интеллекта» — чек-листы, SQL и автотесты](https://habr.com/ru/companies/ssp-soft/articles/1115224/?utm_campaign=1115224&utm_source=habrahabr&utm_medium=rss)
+- [Четыре режима работы с ИИ-агентами: от одиночки на 1,5 млн строк до фабрики Uber](https://habr.com/ru/articles/1116958/?utm_campaign=1116958&utm_source=habrahabr&utm_medium=rss)
 - [Как я писал сетевой chaos-прокси под Windows для одного .exe &lpar;и сколько раз сломал себе интернет&rpar;](https://habr.com/ru/articles/1117676/?utm_campaign=1117676&utm_source=habrahabr&utm_medium=rss)
-- [От строки лога к объяснению: развитие POS Analyzer для разбора платёжных операций](https://habr.com/ru/articles/1117668/?utm_campaign=1117668&utm_source=habrahabr&utm_medium=rss)
-- [Охота на Уютного медведя или кого в действительности видит ваш SOC](https://habr.com/ru/companies/otus/articles/1112844/?utm_campaign=1112844&utm_source=habrahabr&utm_medium=rss)
-- [Как ИИ помог нам контролировать качество журналов и не утонуть в данных](https://habr.com/ru/companies/sberbank/articles/1116926/?utm_campaign=1116926&utm_source=habrahabr&utm_medium=rss)
-- [ИИ‑агент на веб‑CTF: четыре типа задач и разбор его решений](https://habr.com/ru/companies/cloud4y/articles/1117280/?utm_campaign=1117280&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Почему автотест проходит со второго раза? Пять опытов с одной кнопкой в Selenium и Playwright](https://habr.com/ru/articles/1116846/?utm_campaign=1116846&utm_source=habrahabr&utm_medium=rss)
+- [Кнопка, которую нажали дважды](https://habr.com/ru/articles/1118598/?utm_campaign=1118598&utm_source=habrahabr&utm_medium=rss)
+- [high против max: окупается ли максимальный effort на код-ревью](https://habr.com/ru/articles/1118522/?utm_campaign=1118522&utm_source=habrahabr&utm_medium=rss)
+- [QoS в SD-WAN: благо или «иллюзия»](https://habr.com/ru/companies/icl_group/articles/1118442/?utm_campaign=1118442&utm_source=habrahabr&utm_medium=rss)
 - [Как я решаю проблему багов ИИ](https://habr.com/ru/articles/1118106/?utm_campaign=1118106&utm_source=habrahabr&utm_medium=rss)
-- [Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире](https://habr.com/ru/articles/1117984/?utm_campaign=1117984&utm_source=habrahabr&utm_medium=rss)
-- [Сериал «Медведь» глазами тестировщика: как совмещать скорость и качество в разработке](https://habr.com/ru/companies/skbkontur/articles/1113876/?utm_campaign=1113876&utm_source=habrahabr&utm_medium=rss)
-- [Рецензия на книгу «Тестирование с помощью искусственного интеллекта» — чек-листы, SQL и автотесты](https://habr.com/ru/companies/ssp-soft/articles/1115224/?utm_campaign=1115224&utm_source=habrahabr&utm_medium=rss)
-- [Четыре режима работы с ИИ-агентами: от одиночки на 1,5 млн строк до фабрики Uber](https://habr.com/ru/articles/1116958/?utm_campaign=1116958&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

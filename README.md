@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Как я решаю проблему багов ИИ](https://habr.com/ru/articles/1118106/?utm_campaign=1118106&utm_source=habrahabr&utm_medium=rss)
 - [Мы заставили 12 нейросетей написать ботов для StarCraft II без SDK и свели их в турнире](https://habr.com/ru/articles/1117984/?utm_campaign=1117984&utm_source=habrahabr&utm_medium=rss)
 - [Сериал «Медведь» глазами тестировщика: как совмещать скорость и качество в разработке](https://habr.com/ru/companies/skbkontur/articles/1113876/?utm_campaign=1113876&utm_source=habrahabr&utm_medium=rss)
 - [Рецензия на книгу «Тестирование с помощью искусственного интеллекта» — чек-листы, SQL и автотесты](https://habr.com/ru/companies/ssp-soft/articles/1115224/?utm_campaign=1115224&utm_source=habrahabr&utm_medium=rss)
 - [Четыре режима работы с ИИ-агентами: от одиночки на 1,5 млн строк до фабрики Uber](https://habr.com/ru/articles/1116958/?utm_campaign=1116958&utm_source=habrahabr&utm_medium=rss)
-- [Как я писал сетевой chaos-прокси под Windows для одного .exe &lpar;и сколько раз сломал себе интернет&rpar;](https://habr.com/ru/articles/1117676/?utm_campaign=1117676&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

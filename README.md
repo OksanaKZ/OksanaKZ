@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте](https://habr.com/ru/articles/1118924/?utm_campaign=1118924&utm_source=habrahabr&utm_medium=rss)
+- [Планировщики задач с ИИ: как подключить их к нейросетям через MCP и API](https://habr.com/ru/articles/1117184/?utm_campaign=1117184&utm_source=habrahabr&utm_medium=rss)
 - [Почему автотест проходит со второго раза? Пять опытов с одной кнопкой в Selenium и Playwright](https://habr.com/ru/articles/1116846/?utm_campaign=1116846&utm_source=habrahabr&utm_medium=rss)
 - [Кнопка, которую нажали дважды](https://habr.com/ru/articles/1118598/?utm_campaign=1118598&utm_source=habrahabr&utm_medium=rss)
 - [high против max: окупается ли максимальный effort на код-ревью](https://habr.com/ru/articles/1118522/?utm_campaign=1118522&utm_source=habrahabr&utm_medium=rss)
-- [QoS в SD-WAN: благо или «иллюзия»](https://habr.com/ru/companies/icl_group/articles/1118442/?utm_campaign=1118442&utm_source=habrahabr&utm_medium=rss)
-- [Как я решаю проблему багов ИИ](https://habr.com/ru/articles/1118106/?utm_campaign=1118106&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

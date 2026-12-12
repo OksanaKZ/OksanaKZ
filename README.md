@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Qwen4-35B-A3B на одной RTX PRO 6000: медленнее Qwen3.6 в llama.cpp, вдвое быстрее в vLLM и иероглифы в русском тексте](https://habr.com/ru/articles/1118924/?utm_campaign=1118924&utm_source=habrahabr&utm_medium=rss)
+- [JaCoCo и PIT: один порог, два разных отчета о тестах](https://habr.com/ru/companies/otus/articles/1114348/?utm_campaign=1114348&utm_source=habrahabr&utm_medium=rss)
+- [Кто проверяет проверяющего: три ошибки в тестах моего чат‑бота](https://habr.com/ru/articles/1119068/?utm_campaign=1119068&utm_source=habrahabr&utm_medium=rss)
+- [Как перестать тратить ресурсы на несостоятельный ИИ-пилот: 12 признаков для вызова «панели управления» ходом событий](https://habr.com/ru/companies/cloud_ru/articles/1117906/?utm_campaign=1117906&utm_source=habrahabr&utm_medium=rss)
+- [Как мы внедряем ИИ-агентов в команде разработки 1С](https://habr.com/ru/companies/infostart/articles/1119046/?utm_campaign=1119046&utm_source=habrahabr&utm_medium=rss)
 - [Планировщики задач с ИИ: как подключить их к нейросетям через MCP и API](https://habr.com/ru/articles/1117184/?utm_campaign=1117184&utm_source=habrahabr&utm_medium=rss)
-- [Почему автотест проходит со второго раза? Пять опытов с одной кнопкой в Selenium и Playwright](https://habr.com/ru/articles/1116846/?utm_campaign=1116846&utm_source=habrahabr&utm_medium=rss)
-- [Кнопка, которую нажали дважды](https://habr.com/ru/articles/1118598/?utm_campaign=1118598&utm_source=habrahabr&utm_medium=rss)
-- [high против max: окупается ли максимальный effort на код-ревью](https://habr.com/ru/articles/1118522/?utm_campaign=1118522&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

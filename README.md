@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Бот получил message_id. Почему в SQLite лежит NULL?](https://habr.com/ru/articles/1119316/?utm_campaign=1119316&utm_source=habrahabr&utm_medium=rss)
+- [Второй агент не читает ваш CLAUDE.md: шесть ошибок, которые ловит ревью кода ИИ-агента](https://habr.com/ru/articles/1119170/?utm_campaign=1119170&utm_source=habrahabr&utm_medium=rss)
+- [Что ОБЯЗАН знать разработчик о безопасности кода в эпоху ИИ](https://habr.com/ru/articles/1119168/?utm_campaign=1119168&utm_source=habrahabr&utm_medium=rss)
 - [JaCoCo и PIT: один порог, два разных отчета о тестах](https://habr.com/ru/companies/otus/articles/1114348/?utm_campaign=1114348&utm_source=habrahabr&utm_medium=rss)
 - [Кто проверяет проверяющего: три ошибки в тестах моего чат‑бота](https://habr.com/ru/articles/1119068/?utm_campaign=1119068&utm_source=habrahabr&utm_medium=rss)
-- [Как перестать тратить ресурсы на несостоятельный ИИ-пилот: 12 признаков для вызова «панели управления» ходом событий](https://habr.com/ru/companies/cloud_ru/articles/1117906/?utm_campaign=1117906&utm_source=habrahabr&utm_medium=rss)
-- [Как мы внедряем ИИ-агентов в команде разработки 1С](https://habr.com/ru/companies/infostart/articles/1119046/?utm_campaign=1119046&utm_source=habrahabr&utm_medium=rss)
-- [Планировщики задач с ИИ: как подключить их к нейросетям через MCP и API](https://habr.com/ru/articles/1117184/?utm_campaign=1117184&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

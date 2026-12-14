@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Почему хороший тестировщик — плохой тестировщик](https://habr.com/ru/articles/1119394/?utm_campaign=1119394&utm_source=habrahabr&utm_medium=rss)
-- [Состоялся релиз игрового движка Godot 4.8](https://habr.com/ru/articles/1119274/?utm_campaign=1119274&utm_source=habrahabr&utm_medium=rss)
-- [Второй агент не читает ваш CLAUDE.md: шесть ошибок, которые ловит ревью кода ИИ-агента](https://habr.com/ru/articles/1119170/?utm_campaign=1119170&utm_source=habrahabr&utm_medium=rss)
-- [Что ОБЯЗАН знать разработчик о безопасности кода в эпоху ИИ](https://habr.com/ru/articles/1119168/?utm_campaign=1119168&utm_source=habrahabr&utm_medium=rss)
-- [JaCoCo и PIT: один порог, два разных отчета о тестах](https://habr.com/ru/companies/otus/articles/1114348/?utm_campaign=1114348&utm_source=habrahabr&utm_medium=rss)
+- [Ограничения ИИ-агентов и мультиагентных систем: ожидания и инженерная реальность на Python](https://habr.com/ru/companies/sberbank/articles/1119980/?utm_campaign=1119980&utm_source=habrahabr&utm_medium=rss)
+- [Мы научили одну программу понимать 20 ИИ-агентов. У каждого свой способ сказать «я жду вас» — и половина врёт](https://habr.com/ru/articles/1119910/?utm_campaign=1119910&utm_source=habrahabr&utm_medium=rss)
+- [Тренды в разработке в 2027 году &lpar;часть 2&rpar;](https://habr.com/ru/companies/usetech/articles/1119746/?utm_campaign=1119746&utm_source=habrahabr&utm_medium=rss)
+- [Кто проверит код автотестов? Внутренние библиотеки, ИИ и мутационное тестирование](https://habr.com/ru/companies/alfa/articles/1115568/?utm_campaign=1115568&utm_source=habrahabr&utm_medium=rss)
+- [Тренды в разработке в 2027 году](https://habr.com/ru/companies/usetech/articles/1119738/?utm_campaign=1119738&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Ограничения ИИ-агентов и мультиагентных систем: ожидания и инженерная реальность на Python](https://habr.com/ru/companies/sberbank/articles/1119980/?utm_campaign=1119980&utm_source=habrahabr&utm_medium=rss)
-- [Мы научили одну программу понимать 20 ИИ-агентов. У каждого свой способ сказать «я жду вас» — и половина врёт](https://habr.com/ru/articles/1119910/?utm_campaign=1119910&utm_source=habrahabr&utm_medium=rss)
-- [Тренды в разработке в 2027 году &lpar;часть 2&rpar;](https://habr.com/ru/companies/usetech/articles/1119746/?utm_campaign=1119746&utm_source=habrahabr&utm_medium=rss)
-- [Кто проверит код автотестов? Внутренние библиотеки, ИИ и мутационное тестирование](https://habr.com/ru/companies/alfa/articles/1115568/?utm_campaign=1115568&utm_source=habrahabr&utm_medium=rss)
-- [Тренды в разработке в 2027 году](https://habr.com/ru/companies/usetech/articles/1119738/?utm_campaign=1119738&utm_source=habrahabr&utm_medium=rss)
+- [Жизнь после Ingress NGINX: сравнительное исследование Ingress-контроллеров Kubernetes](https://habr.com/ru/companies/kaspersky/articles/1120278/?utm_campaign=1120278&utm_source=habrahabr&utm_medium=rss)
+- [Генеральский эффект как метод тестирования ПО](https://habr.com/ru/articles/1120318/?utm_campaign=1120318&utm_source=habrahabr&utm_medium=rss)
+- [Почему RAG с Recall@5 = 100% всё равно ошибается: эксперимент на 1080 проверках](https://habr.com/ru/articles/1120270/?utm_campaign=1120270&utm_source=habrahabr&utm_medium=rss)
+- [Полевое тестирование базовых станций: как мы проверяем то, чего не видно в лаборатории](https://habr.com/ru/companies/yadro/articles/1119724/?utm_campaign=1119724&utm_source=habrahabr&utm_medium=rss)
+- [Это не AI: Как менялся найм тестировщиков в РФ и США в 2026 году](https://habr.com/ru/articles/1120184/?utm_campaign=1120184&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

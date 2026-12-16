@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С](https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss)
-- [Ищем хвостиков по фото: DS-инженер Авито о том, как создавался ХвостРадар](https://habr.com/ru/companies/avito/articles/1114182/?utm_campaign=1114182&utm_source=habrahabr&utm_medium=rss)
+- [Электронные подписи и авторизация: а стоит ли оно того?](https://habr.com/ru/articles/1120988/?utm_campaign=1120988&utm_source=habrahabr&utm_medium=rss)
+- [Как проверять сгенерированные LLM спецификации TLA+ после успешного запуска TLC](https://habr.com/ru/articles/1120956/?utm_campaign=1120956&utm_source=habrahabr&utm_medium=rss)
+- [Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С](https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss)
+- [Ищем хвостиков по фото: DS‑инженер Авито о том, как создавался ХвостРадар](https://habr.com/ru/companies/avito/articles/1114182/?utm_campaign=1114182&utm_source=habrahabr&utm_medium=rss)
 - [[Перевод] Как свет может помочь при болезни Паркинсона](https://habr.com/ru/companies/speshu_ai/articles/1120746/?utm_campaign=1120746&utm_source=habrahabr&utm_medium=rss)
-- [Как мы сплитуем аудиторию для сотен параллельных A/B-тестов в VK](https://habr.com/ru/companies/vk/articles/1120668/?utm_campaign=1120668&utm_source=habrahabr&utm_medium=rss)
-- [Продали одну конфету, пропали 25](https://habr.com/ru/companies/habr_evotor/articles/1120408/?utm_campaign=1120408&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

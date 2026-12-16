@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [1С в 2026 году: новые технологии, грамотная архитектура и обновления без неприятных сюрпризов](https://habr.com/ru/companies/infostart/articles/1120642/?utm_campaign=1120642&utm_source=habrahabr&utm_medium=rss)
+- [Независимое ревью за 10 долларов: как я выбирал вторую модель для проверки кода](https://habr.com/ru/articles/1120454/?utm_campaign=1120454&utm_source=habrahabr&utm_medium=rss)
+- [Burp Suite для QA: проверяем права доступа](https://habr.com/ru/companies/naumen/articles/1120398/?utm_campaign=1120398&utm_source=habrahabr&utm_medium=rss)
 - [Жизнь после Ingress NGINX: сравнительное исследование Ingress-контроллеров Kubernetes](https://habr.com/ru/companies/kaspersky/articles/1120278/?utm_campaign=1120278&utm_source=habrahabr&utm_medium=rss)
 - [Генеральский эффект как метод тестирования ПО](https://habr.com/ru/articles/1120318/?utm_campaign=1120318&utm_source=habrahabr&utm_medium=rss)
-- [Почему RAG с Recall@5 = 100% всё равно ошибается: эксперимент на 1080 проверках](https://habr.com/ru/articles/1120270/?utm_campaign=1120270&utm_source=habrahabr&utm_medium=rss)
-- [Полевое тестирование базовых станций: как мы проверяем то, чего не видно в лаборатории](https://habr.com/ru/companies/yadro/articles/1119724/?utm_campaign=1119724&utm_source=habrahabr&utm_medium=rss)
-- [Это не AI: Как менялся найм тестировщиков в РФ и США в 2026 году](https://habr.com/ru/articles/1120184/?utm_campaign=1120184&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

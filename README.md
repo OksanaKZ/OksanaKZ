@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [1С в 2026 году: новые технологии, грамотная архитектура и обновления без неприятных сюрпризов](https://habr.com/ru/companies/infostart/articles/1120642/?utm_campaign=1120642&utm_source=habrahabr&utm_medium=rss)
-- [Независимое ревью за 10 долларов: как я выбирал вторую модель для проверки кода](https://habr.com/ru/articles/1120454/?utm_campaign=1120454&utm_source=habrahabr&utm_medium=rss)
-- [Burp Suite для QA: проверяем права доступа](https://habr.com/ru/companies/naumen/articles/1120398/?utm_campaign=1120398&utm_source=habrahabr&utm_medium=rss)
-- [Жизнь после Ingress NGINX: сравнительное исследование Ingress-контроллеров Kubernetes](https://habr.com/ru/companies/kaspersky/articles/1120278/?utm_campaign=1120278&utm_source=habrahabr&utm_medium=rss)
-- [Генеральский эффект как метод тестирования ПО](https://habr.com/ru/articles/1120318/?utm_campaign=1120318&utm_source=habrahabr&utm_medium=rss)
+- [Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С](https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss)
+- [Ищем хвостиков по фото: DS-инженер Авито о том, как создавался ХвостРадар](https://habr.com/ru/companies/avito/articles/1114182/?utm_campaign=1114182&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Как свет может помочь при болезни Паркинсона](https://habr.com/ru/companies/speshu_ai/articles/1120746/?utm_campaign=1120746&utm_source=habrahabr&utm_medium=rss)
+- [Как мы сплитуем аудиторию для сотен параллельных A/B-тестов в VK](https://habr.com/ru/companies/vk/articles/1120668/?utm_campaign=1120668&utm_source=habrahabr&utm_medium=rss)
+- [Продали одну конфету, пропали 25](https://habr.com/ru/companies/habr_evotor/articles/1120408/?utm_campaign=1120408&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

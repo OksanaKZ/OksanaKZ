@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Что важно при выборе SIEM. Результаты исследования](https://habr.com/ru/specials/1120206/?utm_campaign=1120206&utm_source=habrahabr&utm_medium=rss)
+- [Что упустили 64 зелёных теста на авторизацию REST API](https://habr.com/ru/articles/1121368/?utm_campaign=1121368&utm_source=habrahabr&utm_medium=rss)
+- [Нагрузочное тестирование на минималках](https://habr.com/ru/companies/tbank/articles/1121284/?utm_campaign=1121284&utm_source=habrahabr&utm_medium=rss)
+- [Я попросил GPT-6.2 и GPT-6.3 Astra доработать код друг друга. Обе машины поехали медленнее](https://habr.com/ru/articles/1121054/?utm_campaign=1121054&utm_source=habrahabr&utm_medium=rss)
 - [Электронные подписи и авторизация: а стоит ли оно того?](https://habr.com/ru/articles/1120988/?utm_campaign=1120988&utm_source=habrahabr&utm_medium=rss)
-- [Как проверять сгенерированные LLM спецификации TLA+ после успешного запуска TLC](https://habr.com/ru/articles/1120956/?utm_campaign=1120956&utm_source=habrahabr&utm_medium=rss)
-- [Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С](https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss)
-- [Ищем хвостиков по фото: DS‑инженер Авито о том, как создавался ХвостРадар](https://habr.com/ru/companies/avito/articles/1114182/?utm_campaign=1114182&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Как свет может помочь при болезни Паркинсона](https://habr.com/ru/companies/speshu_ai/articles/1120746/?utm_campaign=1120746&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Вышел Wireshark 5.0.1](https://habr.com/ru/articles/1121426/?utm_campaign=1121426&utm_source=habrahabr&utm_medium=rss)
-- [Как проверить пользу скилла с помощью evals — на примере падения CI](https://habr.com/ru/companies/avito/articles/1118918/?utm_campaign=1118918&utm_source=habrahabr&utm_medium=rss)
-- [Нагрузочное тестирование без розовых очков: как проверить систему до того, как это сделают пользователи](https://habr.com/ru/companies/T1Holding/articles/1120428/?utm_campaign=1120428&utm_source=habrahabr&utm_medium=rss)
-- [Что важно при выборе SIEM. Результаты исследования](https://habr.com/ru/specials/1120206/?utm_campaign=1120206&utm_source=habrahabr&utm_medium=rss)
-- [Что упустили 64 зелёных теста на авторизацию REST API](https://habr.com/ru/articles/1121368/?utm_campaign=1121368&utm_source=habrahabr&utm_medium=rss)
+- [Автоматизация тестирования сетевого ПО: Python, pytest и Netmiko на виртуальных и железных стендах](https://habr.com/ru/companies/infowatch/articles/1121898/?utm_campaign=1121898&utm_source=habrahabr&utm_medium=rss)
+- [DevOps и автотестирование в 1С: как встроить ИИ в процесс разработки](https://habr.com/ru/companies/infostart/articles/1122054/?utm_campaign=1122054&utm_source=habrahabr&utm_medium=rss)
+- [Задача «Сдана», базу ещё не обновляли. Как я переносил разработку из Cursor в 1С: Напарник](https://habr.com/ru/articles/1121972/?utm_campaign=1121972&utm_source=habrahabr&utm_medium=rss)
+- [Почему зелёные E2E-тесты не гарантируют корректность интерфейса при возврате из BFCache](https://habr.com/ru/articles/1121916/?utm_campaign=1121916&utm_source=habrahabr&utm_medium=rss)
+- [Как я в Контур.Логистике потратил миллиард на Playwright](https://habr.com/ru/companies/skbkontur/articles/1121664/?utm_campaign=1121664&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

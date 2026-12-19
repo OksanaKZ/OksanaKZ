@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [После обратной связи на Хабре я научил RealityLint понимать контекст команд в README](https://habr.com/ru/articles/1122130/?utm_campaign=1122130&utm_source=habrahabr&utm_medium=rss)
+- [Вышел дистрибутив CAINE 15.0 &lpar;Computer Aided INvestigative Environment&rpar; для проведения криманализа данных на ПК](https://habr.com/ru/articles/1121836/?utm_campaign=1121836&utm_source=habrahabr&utm_medium=rss)
 - [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_campaign=1122254&utm_source=habrahabr&utm_medium=rss)
 - [Автоматизация тестирования сетевого ПО: Python, pytest и Netmiko на виртуальных и железных стендах](https://habr.com/ru/companies/infowatch/articles/1121898/?utm_campaign=1121898&utm_source=habrahabr&utm_medium=rss)
 - [DevOps и автотестирование в 1С: как встроить ИИ в процесс разработки](https://habr.com/ru/companies/infostart/articles/1122054/?utm_campaign=1122054&utm_source=habrahabr&utm_medium=rss)
-- [Задача «Сдана», базу ещё не обновляли. Как я переносил разработку из Cursor в 1С: Напарник](https://habr.com/ru/articles/1121972/?utm_campaign=1121972&utm_source=habrahabr&utm_medium=rss)
-- [Почему зелёные E2E-тесты не гарантируют корректность интерфейса при возврате из BFCache](https://habr.com/ru/articles/1121916/?utm_campaign=1121916&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

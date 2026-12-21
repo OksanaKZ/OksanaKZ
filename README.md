@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [Почему 2 + 2 + 1 не давали пяти. Как мы теряли события между запусками планировщика в Java](https://habr.com/ru/articles/1122438/?utm_campaign=1122438&utm_source=habrahabr&utm_medium=rss)
-- [Сервер замер на 2 секунды, а нагрузочный тест показал p99 11 мс](https://habr.com/ru/articles/1122420/?utm_campaign=1122420&utm_source=habrahabr&utm_medium=rss)
-- [После обратной связи на Хабре я научил RealityLint понимать контекст команд в README](https://habr.com/ru/articles/1122130/?utm_campaign=1122130&utm_source=habrahabr&utm_medium=rss)
-- [Вышел дистрибутив CAINE 15.0 &lpar;Computer Aided INvestigative Environment&rpar; для проведения криманализа данных на ПК](https://habr.com/ru/articles/1121836/?utm_campaign=1121836&utm_source=habrahabr&utm_medium=rss)
-- [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_campaign=1122254&utm_source=habrahabr&utm_medium=rss)
+- [Как тестовый двойник скрывает дублирование ссылок после тайм-аута Telegram Bot API](https://habr.com/ru/articles/1123062/?utm_campaign=1123062&utm_source=habrahabr&utm_medium=rss)
+- [Бесплатный дебаг на проде без деплоя](https://habr.com/ru/companies/cian/articles/1123028/?utm_campaign=1123028&utm_source=habrahabr&utm_medium=rss)
+- [Маленький DSL вместо правок страницы: как мы проверяем персонализацию](https://habr.com/ru/articles/1122928/?utm_campaign=1122928&utm_source=habrahabr&utm_medium=rss)
+- [Зеленый — не значит проверяет: как мы писали мобильные автотесты с ИИ](https://habr.com/ru/companies/garage8/articles/1122874/?utm_campaign=1122874&utm_source=habrahabr&utm_medium=rss)
+- [Как спроектировать пилот мультиагентной системы для разработки ПО](https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_campaign=1120624&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

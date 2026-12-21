@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [На Хабре поспорили, сможет ли ИИ найти ошибки в вёрстке на 20 разрешениях экрана. Я решил проверить](https://habr.com/ru/articles/1123196/?utm_campaign=1123196&utm_source=habrahabr&utm_medium=rss)
+- [Зелёная сборка, пропущенный тест: как проверить, что Maven действительно запускает JUnit](https://habr.com/ru/companies/otus/articles/1114354/?utm_campaign=1114354&utm_source=habrahabr&utm_medium=rss)
+- [Я добавил одну строку в CSV, и прошлое изменилось](https://habr.com/ru/articles/1123134/?utm_campaign=1123134&utm_source=habrahabr&utm_medium=rss)
 - [Как тестовый двойник скрывает дублирование ссылок после тайм-аута Telegram Bot API](https://habr.com/ru/articles/1123062/?utm_campaign=1123062&utm_source=habrahabr&utm_medium=rss)
 - [Бесплатный дебаг на проде без деплоя](https://habr.com/ru/companies/cian/articles/1123028/?utm_campaign=1123028&utm_source=habrahabr&utm_medium=rss)
-- [Маленький DSL вместо правок страницы: как мы проверяем персонализацию](https://habr.com/ru/articles/1122928/?utm_campaign=1122928&utm_source=habrahabr&utm_medium=rss)
-- [Зеленый — не значит проверяет: как мы писали мобильные автотесты с ИИ](https://habr.com/ru/companies/garage8/articles/1122874/?utm_campaign=1122874&utm_source=habrahabr&utm_medium=rss)
-- [Как спроектировать пилот мультиагентной системы для разработки ПО](https://habr.com/ru/companies/codesrc_it/articles/1120624/?utm_campaign=1120624&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

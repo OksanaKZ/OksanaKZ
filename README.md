@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Справится ли YADRO с фабрикой ЦОД? Вскрываем «золотую скорлупку» коммутаторов KORNFELD D-серии](https://habr.com/ru/companies/k2tech/articles/1123654/?utm_campaign=1123654&utm_source=habrahabr&utm_medium=rss)
+- [Когда тест то зелёный, то красный](https://habr.com/ru/companies/otus/articles/1120022/?utm_campaign=1120022&utm_source=habrahabr&utm_medium=rss)
 - [Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С](https://habr.com/ru/companies/infostart/articles/1123510/?utm_campaign=1123510&utm_source=habrahabr&utm_medium=rss)
 - [Девять ошибок на третьей строке. Что проверяли тесты экспортёра](https://habr.com/ru/articles/1123266/?utm_campaign=1123266&utm_source=habrahabr&utm_medium=rss)
-- [От требований до релиза: как мы объединили AI,.NET и многоступенчатое тестирование банковской платформы](https://habr.com/ru/companies/alfa/articles/1123042/?utm_campaign=1123042&utm_source=habrahabr&utm_medium=rss)
-- [Как Chrome и Firefox копируют PNG в буфер обмена: эксперименты и разбор исходников](https://habr.com/ru/companies/first/articles/1122814/?utm_campaign=1122814&utm_source=habrahabr&utm_medium=rss)
-- [Ставки сделаны. Как мы тестируем рекламные алгоритмы вместе с AI](https://habr.com/ru/companies/ozontech/articles/1121554/?utm_campaign=1121554&utm_source=habrahabr&utm_medium=rss)
+- [От требований до релиза: как мы объединили AI, .NET и многоступенчатое тестирование банковской платформы](https://habr.com/ru/companies/alfa/articles/1123042/?utm_campaign=1123042&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

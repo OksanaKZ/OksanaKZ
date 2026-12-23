@@ -37,7 +37,7 @@
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
 - [Кнопка нажалась, а отчёт не появился в Java‑автотесте](https://habr.com/ru/companies/otus/articles/1114356/?utm_campaign=1114356&utm_source=habrahabr&utm_medium=rss)
-- [Я сделал программу, которая прячет лицо на стриме. В проверке она показала его в 36 кадрах из 60](https://habr.com/ru/articles/1123834/?utm_campaign=1123834&utm_source=habrahabr&utm_medium=rss)
+- [Я сделал программу, которая прячет лицо на стриме. В проверке она показала его в 36 кадрах из 60](https://habr.com/ru/articles/1123834/?utm_campaign=1123834&utm_source=habrahabr&utm_medium=rss)
 - [Справится ли YADRO с фабрикой ЦОД? Вскрываем «золотую скорлупку» коммутаторов KORNFELD D-серии](https://habr.com/ru/companies/k2tech/articles/1123654/?utm_campaign=1123654&utm_source=habrahabr&utm_medium=rss)
 - [Когда тест то зелёный, то красный](https://habr.com/ru/companies/otus/articles/1120022/?utm_campaign=1120022&utm_source=habrahabr&utm_medium=rss)
 - [Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С](https://habr.com/ru/companies/infostart/articles/1123510/?utm_campaign=1123510&utm_source=habrahabr&utm_medium=rss)

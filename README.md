@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [ИИ для ручного тестировщика: что отдать, где он ошибается и как не сжечь токены](https://habr.com/ru/companies/petrovich-tech/articles/1122186/?utm_campaign=1122186&utm_source=habrahabr&utm_medium=rss)
+- [Разработка собственной RMS: как мы перестали искать требования по чатам, тикетам и памяти сотрудников](https://habr.com/ru/companies/tochka/articles/1123990/?utm_campaign=1123990&utm_source=habrahabr&utm_medium=rss)
+- [Одна кнопка в 1С и 14 успешных загрузок. Как GigaCode искал повторы в заказе](https://habr.com/ru/companies/infostart/articles/1120136/?utm_campaign=1120136&utm_source=habrahabr&utm_medium=rss)
+- [После /compact старая версия Claude Code отправила модели 755 строк логов, новая — пути к файлам](https://habr.com/ru/articles/1123962/?utm_campaign=1123962&utm_source=habrahabr&utm_medium=rss)
 - [Кнопка нажалась, а отчёт не появился в Java‑автотесте](https://habr.com/ru/companies/otus/articles/1114356/?utm_campaign=1114356&utm_source=habrahabr&utm_medium=rss)
-- [Я сделал программу, которая прячет лицо на стриме. В проверке она показала его в 36 кадрах из 60](https://habr.com/ru/articles/1123834/?utm_campaign=1123834&utm_source=habrahabr&utm_medium=rss)
-- [Справится ли YADRO с фабрикой ЦОД? Вскрываем «золотую скорлупку» коммутаторов KORNFELD D-серии](https://habr.com/ru/companies/k2tech/articles/1123654/?utm_campaign=1123654&utm_source=habrahabr&utm_medium=rss)
-- [Когда тест то зелёный, то красный](https://habr.com/ru/companies/otus/articles/1120022/?utm_campaign=1120022&utm_source=habrahabr&utm_medium=rss)
-- [Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С](https://habr.com/ru/companies/infostart/articles/1123510/?utm_campaign=1123510&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

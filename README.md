@@ -39,6 +39,6 @@
 - [Чем ручное тестирование СХД отличается от классического ручного тестирования: разбираем на примере TATLIN.AFA](https://habr.com/ru/companies/yadro/articles/1122112/?utm_campaign=1122112&utm_source=habrahabr&utm_medium=rss)
 - [Конкурс «Роботы в деле» от Хабр и НАУРР продлевается до 28 февраля 2027 года](https://habr.com/ru/articles/1124336/?utm_campaign=1124336&utm_source=habrahabr&utm_medium=rss)
 - [Собеседование на 120 рублей. Баг нашли в пятницу. Когда выгоднее сказать?](https://habr.com/ru/articles/1124484/?utm_campaign=1124484&utm_source=habrahabr&utm_medium=rss)
-- [ИИ для ручного тестировщика: что отдать, где он ошибается и как не сжечь токены](https://habr.com/ru/companies/petrovich-tech/articles/1122186/?utm_campaign=1122186&utm_source=habrahabr&utm_medium=rss)
 - [Разработка собственной RMS: как мы перестали искать требования по чатам, тикетам и памяти сотрудников](https://habr.com/ru/companies/tochka/articles/1123990/?utm_campaign=1123990&utm_source=habrahabr&utm_medium=rss)
+- [Одна кнопка в 1С и 14 успешных загрузок. Как GigaCode искал повторы в заказе](https://habr.com/ru/companies/infostart/articles/1120136/?utm_campaign=1120136&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

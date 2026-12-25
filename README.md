@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Почему автотесты проходят поодиночке, но падают в CI: наводим порядок в тестовых данных](https://habr.com/ru/companies/otus/articles/1118574/?utm_campaign=1118574&utm_source=habrahabr&utm_medium=rss)
+- [Claude легко перекладывает JSON&#39;ы, но плывёт на LLM-автоматизации: как AQVEN учит агента собирать AI workflow пачками](https://habr.com/ru/articles/1125102/?utm_campaign=1125102&utm_source=habrahabr&utm_medium=rss)
+- [Есть ли жизнь после блокировки ClaudeCode? Студент, RTX 3090 и одна кнопка](https://habr.com/ru/articles/1124984/?utm_campaign=1124984&utm_source=habrahabr&utm_medium=rss)
+- [Как запрос пропустил 355 840 событий и всё равно вернул правильный счёт](https://habr.com/ru/articles/1124604/?utm_campaign=1124604&utm_source=habrahabr&utm_medium=rss)
 - [Чем ручное тестирование СХД отличается от классического ручного тестирования: разбираем на примере TATLIN.AFA](https://habr.com/ru/companies/yadro/articles/1122112/?utm_campaign=1122112&utm_source=habrahabr&utm_medium=rss)
-- [Конкурс «Роботы в деле» от Хабр и НАУРР продлевается до 28 февраля 2027 года](https://habr.com/ru/articles/1124336/?utm_campaign=1124336&utm_source=habrahabr&utm_medium=rss)
-- [Собеседование на 120 рублей. Баг нашли в пятницу. Когда выгоднее сказать?](https://habr.com/ru/articles/1124484/?utm_campaign=1124484&utm_source=habrahabr&utm_medium=rss)
-- [Разработка собственной RMS: как мы перестали искать требования по чатам, тикетам и памяти сотрудников](https://habr.com/ru/companies/tochka/articles/1123990/?utm_campaign=1123990&utm_source=habrahabr&utm_medium=rss)
-- [Одна кнопка в 1С и 14 успешных загрузок. Как GigaCode искал повторы в заказе](https://habr.com/ru/companies/infostart/articles/1120136/?utm_campaign=1120136&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

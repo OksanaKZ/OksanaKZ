@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [chillffi в DevOps для LLM: или как меня игнорирует Яндекс](https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Как я измерял ускорение в Swift и почему пришлось чередовать замеры](https://habr.com/ru/articles/1122630/?utm_campaign=1122630&utm_source=habrahabr&utm_medium=rss)
 - [SpaceWeb &lpar;ГК «Рунити»&rpar; сообщила о попытке внешней атаки на почтовый хостинг](https://habr.com/ru/articles/1125360/?utm_campaign=1125360&utm_source=habrahabr&utm_medium=rss)
 - [E2E‑тестирование в Московской Бирже: как мы приручили ИИ и перестали тонуть в баг‑репортах](https://habr.com/ru/companies/moex/articles/1125114/?utm_campaign=1125114&utm_source=habrahabr&utm_medium=rss)
 - [Как управлять смешанным парком АРМ в едином контуре](https://habr.com/ru/companies/icl_group/articles/1124678/?utm_campaign=1124678&utm_source=habrahabr&utm_medium=rss)
-- [Рабочая нагрузка, усталость и требования к себе: исследование самочувствия QA-инженеров](https://habr.com/ru/companies/avito/articles/1119356/?utm_campaign=1119356&utm_source=habrahabr&utm_medium=rss)
-- [Почему автотесты проходят поодиночке, но падают в CI: наводим порядок в тестовых данных](https://habr.com/ru/companies/otus/articles/1118574/?utm_campaign=1118574&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

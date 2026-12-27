@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
-- [chillffi в DevOps для LLM: или как меня игнорирует Яндекс](https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss)
+- [Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам](https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss)
+- [chillffi в DevOps для LLM: или как меня игнорирует Яндекс](https://habr.com/ru/articles/1125212/?utm_campaign=1125212&utm_source=habrahabr&utm_medium=rss)
 - [[Перевод] Как я измерял ускорение в Swift и почему пришлось чередовать замеры](https://habr.com/ru/articles/1122630/?utm_campaign=1122630&utm_source=habrahabr&utm_medium=rss)
 - [SpaceWeb &lpar;ГК «Рунити»&rpar; сообщила о попытке внешней атаки на почтовый хостинг](https://habr.com/ru/articles/1125360/?utm_campaign=1125360&utm_source=habrahabr&utm_medium=rss)
 - [E2E‑тестирование в Московской Бирже: как мы приручили ИИ и перестали тонуть в баг‑репортах](https://habr.com/ru/companies/moex/articles/1125114/?utm_campaign=1125114&utm_source=habrahabr&utm_medium=rss)
-- [Как управлять смешанным парком АРМ в едином контуре](https://habr.com/ru/companies/icl_group/articles/1124678/?utm_campaign=1124678&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

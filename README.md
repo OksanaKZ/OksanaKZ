@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Концепция системного журнала в ОС «Нейтрино»](https://habr.com/ru/companies/swd_es/articles/1124500/?utm_campaign=1124500&utm_source=habrahabr&utm_medium=rss)
 - [Два тайм‑аута подряд. А служба вообще получила запрос?](https://habr.com/ru/articles/1124950/?utm_campaign=1124950&utm_source=habrahabr&utm_medium=rss)
 - [Справится ли YADRO с фабрикой ЦОД? Часть 2: Multi-Pod, Back-to-Back и межподовая дружба](https://habr.com/ru/companies/k2tech/articles/1126102/?utm_campaign=1126102&utm_source=habrahabr&utm_medium=rss)
 - [Патч прошёл 925 тестов. Почему numeric_range&lpar;0, 10&rpar;[2:5] печатается как numeric_range&lpar;2, 10&rpar;?](https://habr.com/ru/articles/1126060/?utm_campaign=1126060&utm_source=habrahabr&utm_medium=rss)
 - [ИИ написал код за $182. Проверка стоила $801](https://habr.com/ru/articles/1125920/?utm_campaign=1125920&utm_source=habrahabr&utm_medium=rss)
-- [Как я за день сделал себе симулятор местоположения](https://habr.com/ru/articles/1125860/?utm_campaign=1125860&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

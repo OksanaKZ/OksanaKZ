@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Я добавил «Добрый день», и бот поддержки поменял решение](https://habr.com/ru/articles/1126796/?utm_campaign=1126796&utm_source=habrahabr&utm_medium=rss)
 - [Что произойдёт, если передать одно поручение через 64 ИИ-агента](https://habr.com/ru/articles/1126864/?utm_campaign=1126864&utm_source=habrahabr&utm_medium=rss)
 - [Не фронтир и не спринтер. Как собрать команду из 14 ИИ-агентов на self-hosted Qwen](https://habr.com/ru/companies/runity/articles/1126654/?utm_campaign=1126654&utm_source=habrahabr&utm_medium=rss)
 - [Маркировка в 1С в 2027 году. Семь сценариев проверки перед запуском](https://habr.com/ru/companies/infostart/articles/1126612/?utm_campaign=1126612&utm_source=habrahabr&utm_medium=rss)
 - [Концепция системного журнала в ОС «Нейтрино»](https://habr.com/ru/companies/swd_es/articles/1124500/?utm_campaign=1124500&utm_source=habrahabr&utm_medium=rss)
-- [Два тайм‑аута подряд. А служба вообще получила запрос?](https://habr.com/ru/articles/1124950/?utm_campaign=1124950&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->

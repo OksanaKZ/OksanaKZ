@@ -36,9 +36,9 @@
 
 ## :globe_with_meridians: Latest Posts from Habr about Testing
 <!-- BLOG-POST-LIST:START -->
+- [Как проверить расчет закупки, если поставщики продают упаковками](https://habr.com/ru/articles/1127564/?utm_campaign=1127564&utm_source=habrahabr&utm_medium=rss)
+- [Как найти две переставленные команды в графическом диктанте по трём суммам](https://habr.com/ru/articles/1127560/?utm_campaign=1127560&utm_source=habrahabr&utm_medium=rss)
+- [Пять минут на стенд, полчаса на регресс. Как я собирал свой CI/CD-конвейер в GitLab](https://habr.com/ru/articles/1127382/?utm_campaign=1127382&utm_source=habrahabr&utm_medium=rss)
+- [Пять ловушек RLS в Postgres, которые пропустит зелёный набор тестов](https://habr.com/ru/articles/1123688/?utm_campaign=1123688&utm_source=habrahabr&utm_medium=rss)
 - [[Перевод] Паттерны проектирования API, о которых вам никто не расскажет](https://habr.com/ru/articles/1127206/?utm_campaign=1127206&utm_source=habrahabr&utm_medium=rss)
-- [Я добавил «Добрый день», и бот поддержки поменял решение](https://habr.com/ru/articles/1126796/?utm_campaign=1126796&utm_source=habrahabr&utm_medium=rss)
-- [Что произойдёт, если передать одно поручение через 64 ИИ-агента](https://habr.com/ru/articles/1126864/?utm_campaign=1126864&utm_source=habrahabr&utm_medium=rss)
-- [Не фронтир и не спринтер. Как собрать команду из 14 ИИ-агентов на self-hosted Qwen](https://habr.com/ru/companies/runity/articles/1126654/?utm_campaign=1126654&utm_source=habrahabr&utm_medium=rss)
-- [Маркировка в 1С в 2027 году. Семь сценариев проверки перед запуском](https://habr.com/ru/companies/infostart/articles/1126612/?utm_campaign=1126612&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
